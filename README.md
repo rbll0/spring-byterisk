@@ -23,8 +23,8 @@
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/usuario/repo.git
-   cd repo
+   git clone https://github.com/rbll0/spring-byterisk.git
+   cd spring-byterisk
    
 2. Instale as dependências e compile o projeto:
    ```bash
@@ -46,8 +46,8 @@
 
 # Configurações do datasource Oracle
 - spring.datasource.url=jdbc:oracle:thin:@oracle.fiap.com.br:1521:orcl
-- spring.datasource.username=rm553326
-- spring.datasource.password=091003
+- spring.datasource.username=${DB_USERNAME}
+- spring.datasource.password=${DB_PASSWORD}
 - spring.datasource.driver-class-name=oracle.jdbc.OracleDriver
 
 # Configurações do JPA e Hibernate
